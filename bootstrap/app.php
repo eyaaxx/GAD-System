@@ -1,0 +1,25 @@
+<?php
+
+use App\Http\Middleware\CheckRole;
+use Illuminate\Foundation\Application;
+use App\Http\Middleware\PreventBackHistory;
+use Symfony\Component\HttpFoundation\Request;
+use Illuminate\Foundation\Configuration\Exceptions;
+use Illuminate\Foundation\Configuration\Middleware;
+
+return Application::configure(basePath: dirname(__DIR__))
+    ->withRouting(
+        web: __DIR__ . '/../routes/web.php',
+        commands: __DIR__ . '/../routes/console.php',
+        health: '/up',
+    )
+    ->withMiddleware(function (Middleware $middleware) {
+        $middleware->redirectGuestsTo(fn(Request $request) => '/');
+        $middleware->alias([
+            'prevent-back-history' => PreventBackHistory::class,
+            'role' => CheckRole::class,
+        ]);
+    })
+    ->withExceptions(function (Exceptions $exceptions) {
+        //
+    })->create();

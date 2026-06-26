@@ -1,0 +1,37 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.20",
+        "axios": "^1.7.4",
+        "concurrently": "^9.0.1",
+        "laravel-vite-plugin": "^1.2.0",
+        "path": "^0.12.7",
+        "postcss": "^8.4.47",
+        "tailwindcss": "^3.4.13",
+        "terser": "^5.43.1",
+        "vite": "^6.0.11"
+    },
+    "dependencies": {
+        "@fancyapps/ui": "^6.0.24",
+        "@toast-ui/chart": "^4.6.1",
+        "apexcharts": "^5.3.5",
+        "artplayer": "^5.3.0",
+        "date-fns": "^4.1.0",
+        "html2canvas": "^1.4.1",
+        "izitoast": "^1.4.0",
+        "jquery": "^3.7.1",
+        "jquery-circle-progress": "^1.2.2",
+        "jquery-mask-plugin": "^1.14.16",
+        "nprogress": "^0.2.0",
+        "qr-code-styling": "^1.9.2",
+        "sal.js": "^0.8.5",
+        "summernote": "^0.9.1",
+        "swiper": "^12.0.2",
+        "typed.js": "^2.1.0"
+    }
+}
